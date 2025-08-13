@@ -1,0 +1,16 @@
+{
+	"name": "opentui-solid-mono",
+	"private": true,
+	"workspaces": {
+		"packages": [
+			"packages/*",
+			"example/"
+		]
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	}
+}
